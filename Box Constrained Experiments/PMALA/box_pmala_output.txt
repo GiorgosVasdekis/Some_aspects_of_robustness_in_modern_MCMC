@@ -1,0 +1,18 @@
+d = 10000; single runs N = 1000000; replicated runs: 10 x 100000 iterations
+
+===== lambda = 0.01 =====
+exact: mass outside the box 0.0756; E[x_i^2] = 0.3569 under pi^lam vs 0.2911 under pi
+tuned step-size h = 1.105e-03 (acceptance 0.57 at stationarity); per-coordinate move sqrt(2h) = 0.047
+single run: acceptance 0.579, MSE of the mean 4.43e-04, fraction outside the box 0.0756  [281 s]
+10 runs of 100000 iterations: acceptance 0.580 (+- 0.001), MSE of the mean 4.35e-03 (+- 4.3e-05), fraction outside 0.0755  [184 s]
+
+===== lambda = 0.001 =====
+exact: mass outside the box 0.0267; E[x_i^2] = 0.3114 under pi^lam vs 0.2911 under pi
+tuned step-size h = 1.695e-04 (acceptance 0.57 at stationarity); per-coordinate move sqrt(2h) = 0.018
+single run: acceptance 0.570, MSE of the mean 2.24e-03, fraction outside the box 0.0267  [346 s]
+10 runs of 100000 iterations: acceptance 0.570 (+- 0.001), MSE of the mean 2.19e-02 (+- 2.3e-04), fraction outside 0.0266  [288 s]
+
+lambda   h          accept.    MSE (mean)   outside (exact) outside (emp.)
+0.01     1.11e-03   0.580      4.35e-03     0.0756         0.0755      
+0.001    1.70e-04   0.570      2.19e-02     0.0267         0.0266      
+(MALA with the hard constraint, N = 1e6, h = 5e-7: MSE of the mean of x_1 about 0.25, see Figure fig:MALA.Truncated.Gauss)

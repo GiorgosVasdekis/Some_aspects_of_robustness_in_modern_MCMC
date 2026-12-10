@@ -1,0 +1,22 @@
+h = 1e-08   acceptance at stationarity 0.663 (+- 0.026)
+h = 3e-08   acceptance at stationarity 0.498 (+- 0.027)
+h = 1e-07   acceptance at stationarity 0.268 (+- 0.026)
+h = 3e-07   acceptance at stationarity 0.120 (+- 0.012)
+h = 1e-06   acceptance at stationarity 0.015 (+- 0.006)
+h = 3e-06   acceptance at stationarity 0.001 (+- 0.001)
+h = 1e-05   acceptance at stationarity 0.000 (+- 0.000)
+h = 3e-05   acceptance at stationarity 0.000 (+- 0.000)
+h = 1e-04   acceptance at stationarity 0.000 (+- 0.000)
+first-row step-size: h1 = 3e-08 (acceptance at stationarity 0.50)
+d = 10000, N = 100000 iterations per run (budget N*d = 1.0e+09 coordinate-gradient evaluations)
+single run: h = 3e-08, acceptance 1.000, MSE of the mean 0.2515, x_1 range [0.46, 0.54]  (10 s)
+h = 1e-08   acceptance from x0 1.000 (+- 0.000)   MSE 0.2505 (+- 0.0001)   [424 s, 1 of 9 step-sizes done]
+   (projected time for this sweep: 1.1 h)
+h = 3e-08   acceptance from x0 1.000 (+- 0.000)   MSE 0.2512 (+- 0.0003)   [594 s, 2 of 9 step-sizes done]
+h = 1e-07   acceptance from x0 0.998 (+- 0.000)   MSE 0.2541 (+- 0.0002)   [717 s, 3 of 9 step-sizes done]
+h = 3e-07   acceptance from x0 0.813 (+- 0.005)   MSE 0.2613 (+- 0.0004)   [3105 s, 4 of 9 step-sizes done]
+h = 1e-06   acceptance from x0 0.347 (+- 0.004)   MSE 0.2725 (+- 0.0008)   [911 s, 5 of 9 step-sizes done]
+h = 3e-06   acceptance from x0 0.116 (+- 0.002)   MSE 0.2800 (+- 0.0008)   [753 s, 6 of 9 step-sizes done]
+h = 1e-05   acceptance from x0 0.030 (+- 0.001)   MSE 0.2811 (+- 0.0011)   [886 s, 7 of 9 step-sizes done]
+h = 3e-05   acceptance from x0 0.009 (+- 0.000)   MSE 0.2797 (+- 0.0008)   [885 s, 8 of 9 step-sizes done]
+h = 1e-04   acceptance from x0 0.002 (+- 0.000)   MSE 0.2774 (+- 0.0007)   [888 s, 9 of 9 step-sizes done]
