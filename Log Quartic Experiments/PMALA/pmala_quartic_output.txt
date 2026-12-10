@@ -1,0 +1,4 @@
+h = 0.0001: acceptance rate 0.999, mean |x| over the last 500 iterations 1.234 (target: 0.489)
+h = 0.001: acceptance rate 1.000, mean |x| over the last 500 iterations 0.454 (target: 0.489)
+h = 0.01: acceptance rate 0.996, mean |x| over the last 500 iterations 0.455 (target: 0.489)
+h = 0.1: acceptance rate 0.885, mean |x| over the last 500 iterations 0.480 (target: 0.489)
