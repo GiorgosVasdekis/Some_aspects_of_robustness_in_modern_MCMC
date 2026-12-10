@@ -1,0 +1,4 @@
+Single run: 10000 gradient evaluations, 3141 flips, process time 9994, 9993 skeleton points
+ESS of arctan(X): 3089   ESS of 1{X>=5}: 2776   (from 9993 skeleton points, 10000 gradient evaluations)
+Skeleton points per run: mean 9999
+Squared relative error at 1000 / 5000 / 10000 gradient evaluations: 0.0469 / 0.0094 / 0.0047  (+- 0.0011 at 10000)

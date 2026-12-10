@@ -1,0 +1,31 @@
+
+===== MALA =====
+  h =   0.10   acceptance 0.99   mean ESS of arctan(X)    91.4
+  h =   0.50   acceptance 0.93   mean ESS of arctan(X)   219.9
+  h =   1.00   acceptance 0.85   mean ESS of arctan(X)   379.6
+  h =   2.00   acceptance 0.71   mean ESS of arctan(X)   550.3
+  h =   3.00   acceptance 0.60   mean ESS of arctan(X)   641.8
+  h =   5.00   acceptance 0.46   mean ESS of arctan(X)   694.0
+  h =   7.00   acceptance 0.37   mean ESS of arctan(X)   867.2
+  h =  10.00   acceptance 0.28   mean ESS of arctan(X)   736.0
+  h =  15.00   acceptance 0.21   mean ESS of arctan(X)   615.2
+  h =  20.00   acceptance 0.17   mean ESS of arctan(X)   420.7
+  h =  50.00   acceptance 0.09   mean ESS of arctan(X)    47.7
+  -> selected h = 7 (acceptance 0.37)
+  single run: acceptance 0.39, ESS of arctan(X) 738 of 10000, ESS of 1{X>=5} 544
+  squared relative error at iterations 1000 / 5000 / 10000: mean 0.918 / 0.608 / 0.366  (+- 0.267 at 10000)
+     median 0.1893 / 0.0839 / 0.0367;  10%-90% range at 10000: [0.0010, 0.2259]
+
+===== Transformed MALA =====
+  h =   0.05   acceptance 0.98   mean ESS of arctan(X)   182.2
+  h =   0.10   acceptance 0.97   mean ESS of arctan(X)   346.6
+  h =   0.20   acceptance 0.94   mean ESS of arctan(X)   719.0
+  h =   0.50   acceptance 0.87   mean ESS of arctan(X)  1920.6
+  h =   1.00   acceptance 0.74   mean ESS of arctan(X)  3697.9
+  h =   1.50   acceptance 0.63   mean ESS of arctan(X)  4523.2
+  h =   2.00   acceptance 0.52   mean ESS of arctan(X)  4469.4
+  h =   3.00   acceptance 0.37   mean ESS of arctan(X)  3252.6
+  -> selected h = 1.5 (acceptance 0.63)
+  single run: acceptance 0.63, ESS of arctan(X) 4725 of 10000, ESS of 1{X>=5} 4517
+  squared relative error at iterations 1000 / 5000 / 10000: mean 0.040 / 0.006 / 0.004  (+- 0.001 at 10000)
+     median 0.0198 / 0.0025 / 0.0013;  10%-90% range at 10000: [0.0001, 0.0090]
